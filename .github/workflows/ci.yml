@@ -16,7 +16,7 @@ jobs:
         with:
           python-version: "3.14"
      - run: pip install -r requirements-dev.txt
-      - run: pytest -v
+     - run: pytest -v
 
   build-and-push:
     needs: tests
