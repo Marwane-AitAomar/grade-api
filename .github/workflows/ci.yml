@@ -19,7 +19,7 @@ jobs:
       - run: pytest -v
 
   build-and-push:
-    needs: tests
+    needs: test
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     permissions:
