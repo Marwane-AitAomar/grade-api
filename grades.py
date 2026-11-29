@@ -1,6 +1,6 @@
 
 
-PASS_MARK = 10.0   # a module is validated with an average of at least 10/20
+PASS_MARK = 12.0   # a module is validated with an average of at least 10/20
 
 
 def weighted_average(grades):
